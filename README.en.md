@@ -1,0 +1,1 @@
+Getting older, finding a job becoming increasingly difficult, layoffs always around the corner, and AI continuously reshaping the boundaries of software engineering. How far can a 35+ software engineer really go?
